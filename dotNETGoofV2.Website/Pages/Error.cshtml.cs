@@ -10,7 +10,7 @@ using Microsoft.Extensions.Logging;
 namespace dotNETGoofV2.Website.Pages
 {
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-    [IgnoreAntiforgeryToken]
+    [ValidateAntiForgeryToken]
     public class ErrorModel : PageModel
     {
         public string RequestId { get; set; }
