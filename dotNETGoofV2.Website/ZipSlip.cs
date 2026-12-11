@@ -10,7 +10,7 @@ namespace dotNETGoofV2.Website
     {
         public void ExtractEntry(IEnumerator<ZipArchiveEntry> entriesEnumerator, string directory)
         {
-            ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls;
+            ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
             var currentEntry = entriesEnumerator.Current;
             var filePath = Path.Combine(directory, currentEntry.FullName);
             currentEntry.ExtractToFile(filePath);
